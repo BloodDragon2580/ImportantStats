@@ -8,7 +8,7 @@ if not IS_Config then IS_Config = { selected = {} } end
 local data = {
     -- 62 - Mage: Arcane
     [62] = {
-        {"Intellect > Mastery > Versatility > Critical Strike > Haste"},
+        {"Intellect > Haste > Mastery > Critical Strike > Versatility"},
     },
     -- 63 - Mage: Fire
     [63] = {
@@ -21,7 +21,7 @@ local data = {
 
     -- 65 - Paladin: Holy
     [65] = {
-        {"Intellect > Mastery > Haste > Critical Strike > Versatility", "Raiding = Hearld of the Sum"},
+        {"Intellect > Mastery > Haste > Critical Strike > Versatility", "Raiding - Herald of the Sun"},
         {"Intellect > Mastery > Critical Strike > Haste > Versatility", "Raiding - Lightsmith"},
         {"Intellect > Haste > Critical Strike > Versatility > Mastery", "Mythic+"},
     },
@@ -41,7 +41,7 @@ local data = {
     },
     -- 72 - Warrior: Fury
     [72] = {
-        {"Strength > Mastery > Haste > Versatility > Critical Strike"},
+        {"Strength > Haste > Mastery > Critical Strike > Versatility"},
     },
     -- 73 - Warrior: Protection
     [73] = {
@@ -78,7 +78,7 @@ local data = {
     },
     -- 252 - Death Knight: Unholy
     [252] = {
-        {"Mastery > Critical Strike > Haste > Versatility"},
+        {"Strength > Critical Strike > Mastery > Haste > Versatility"},
     },
 
     -- 253 - Hunter: Beast Mastery
@@ -123,12 +123,12 @@ local data = {
 
     -- 262 - Shaman: Elemental
     [262] = {
-        {"Intellect > Mastery > Haste = Versatility > Critical Strike"},
+        {"Intellect > Mastery (to ~72% / ~1200 rating) > Critical Strike = Haste > Versatility"},
     },
     -- 263 - Shaman: Enhancement
     [263] = {
-        {"Agility > Haste > Mastery = Critical Strike > Versatility", "Stormbringer"},
-        {"Agility > Mastery > Haste > Critical Strike > Versatility", "Totemic"},
+        {"Agility > Critical Strike = Mastery > Haste > Versatility", "Stormbringer"},
+        {"Agility > Mastery = Haste > Critical Strike > Versatility", "Totemic"},
     },
     -- 264 - Shaman: Restoration
     [264] = {
@@ -137,7 +137,7 @@ local data = {
 
     -- 265 - Warlock: Affliction
     [265] = {
-        {"Intellect > Haste = Critical Strike > Mastery > Versatility"},
+        {"Intellect > Haste > Critical Strike > Versatility > Mastery"},
     },
     -- 266 - Warlock: Demonology
     [266] = {
@@ -174,8 +174,8 @@ local data = {
     },
     -- 1480 - Demon Hunter: Devourer
     [1480] = {
-        {"Intellect > Haste > Mastery > Critical Strike > Versatility", "Annihilator"},
-        {"Intellect > Mastery > Haste > Critical Strike > Versatility", "Void-Scarred"},
+        {"Intellect > Haste (to ~800) > Mastery >= Critical Strike > Versatility > Haste (over ~800)", "Annihilator"},
+        {"Intellect > Haste (to ~800) > Critical Strike >= Mastery > Versatility > Haste (over ~800)", "Void-Scarred"},
     },
 
     -- 1467 - Evoker: Devastation
@@ -188,8 +188,8 @@ local data = {
     },
     -- 1473 - Evoker: Augmentation
     [1473] = {
-        {"Intellect > Critical Strike > Haste > Mastery = Versatility", "Chronowarden"},
-        {"Intellect > Haste > Critical Strike > Mastery = Versatility", "Scalecommander"},
+        {"Intellect > Mastery > Critical Strike > Haste > Versatility", "Chronowarden"},
+        {"Intellect > Mastery > Critical Strike > Haste > Versatility", "Scalecommander"},
     },
 }
 
